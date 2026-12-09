@@ -29,3 +29,7 @@ Read and parse the files. Play the game as described.
 
 ![Scenarios](/img/scenarios.png)
 
+
+## Experimental Boothbay R1
+
+For the repaired, bounded Boothbay pilot, load only the three relevant source JSON files (Mythos Outlay, Character System and Boothbay scenario), then [R1 experimental protocol](research/boothbay-repaired-v1/PROTOCOL.md) last. Explicitly select Boothbay; do not load the session or audit during play. The profile establishes experimental precedence over conflicting clauses and does not change the generic framework or other scenarios. The complete [session](research/boothbay-repaired-v1/session.md) and [GM-only audit](research/boothbay-repaired-v1/audit.md) are research artifacts, not launch context.
